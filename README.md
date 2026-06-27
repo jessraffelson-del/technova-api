@@ -134,4 +134,4 @@ This API demonstrates a hybrid REST-to-GraphQL migration pattern:
 
 ## Deployment
 
-Deployed on Render: [link coming soon]
+Deployed on Render: https://technova-api-eoat.onrender.com/graphql
